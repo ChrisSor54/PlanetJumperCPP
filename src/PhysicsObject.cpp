@@ -361,7 +361,7 @@ void PhysObj::drawOrbitalPath(sf::RenderWindow& window) {
     for (int i=0; i<orbitalPath.size(); i++) {
         double completionPercent = (double)i/(double)orbitalPath.size();
         pathLine[i+1].position = static_cast<sf::Vector2f>(position + orbitalPath[i]);
-        lineColor.a = std::min(255.0, 255*(1.0 - completionPercent) + 50.0);        
+        lineColor.a = std::min(255.0, 255*(completionPercent) + 50.0);        
         pathLine[i+1].color = lineColor;
     }
     if (isFullOrbit) {

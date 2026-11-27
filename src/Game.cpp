@@ -151,7 +151,7 @@ Body* Game::addSatellite(
     sf::Angle angle,
     double semiMajorAxis,
     double eccentricity,
-    bool antiClockwise,
+    bool clockwise,
     double mass,
     double radius,
     sf::Angle rotationalVelocity,
@@ -177,8 +177,8 @@ Body* Game::addSatellite(
     if (periapsis < combinedRadii) {
         std::cout << "Warning, periapsis collides with parent body radius!" << std::endl;
     }
-    double targetVelocity = sqrt(G*M*(2/r - 1/semiMajorAxis));
-    if (antiClockwise) targetVelocity *= -1.0;
+    double targetVelocity = -sqrt(G*M*(2/r - 1/semiMajorAxis));
+    if (clockwise) targetVelocity *= -1.0;
     Vector2d position = parent->position + Vector2d(r, 0).rotatedBy(angle);
     Vector2d velocity = parent->velocity + Vector2d(0, targetVelocity).rotatedBy(angle);
     return addBody(position, velocity, mass, radius, rotationalVelocity, surfaceFriction, state, color);
@@ -189,7 +189,7 @@ Body* Game::addSatellite(
     sf::Angle angle,
     double semiMajorAxis,
     double eccentricity,
-    bool antiClockwise,
+    bool clockwise,
     double mass,
     double radius,
     sf::Angle rotationalVelocity,
@@ -215,8 +215,8 @@ Body* Game::addSatellite(
     if (periapsis < combinedRadii) {
         std::cout << "Warning, periapsis collides with parent body radius!" << std::endl;
     }
-    double targetVelocity = sqrt(G*M*(2/r - 1/semiMajorAxis));
-    if (antiClockwise) targetVelocity *= -1.0;
+    double targetVelocity = -sqrt(G*M*(2/r - 1/semiMajorAxis));
+    if (clockwise) targetVelocity *= -1.0;
     Vector2d position = parent->position + Vector2d(r, 0).rotatedBy(angle);
     Vector2d velocity = parent->velocity + Vector2d(0, targetVelocity).rotatedBy(angle);
     return addBody(position, velocity, mass, radius, rotationalVelocity, surfaceFriction, state, color, satTexture);

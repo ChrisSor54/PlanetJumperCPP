@@ -60,7 +60,7 @@ int main() {
         sf::degrees(0), // Angle
         75000, // SemiMajorAxis
         0.2, // Eccentricity
-        false, // CounterClockwise orbit
+        false, // Clockwise orbit
         10*pow(10, 7), // Mass
         450, // Radius
         sf::radians(0.0),
@@ -140,7 +140,7 @@ int main() {
         sf::degrees(0), // Angle
         205000, // SemiMajorAxis
         0.2, // Eccentricity
-        false, // CounterClockwise orbit
+        false, // Clockwise orbit
         2*pow(10, 9), // Mass
         550, // Radius
         sf::radians(0.481819315439),
@@ -156,7 +156,7 @@ int main() {
         sf::degrees(0), // Angle
         2050, // SemiMajorAxis
         0.0, // Eccentricity
-        false, // CounterClockwise orbit
+        false, // Clockwise orbit
         7*pow(10, 6), // Mass
         100, // Radius
         sf::radians(1),
@@ -172,7 +172,7 @@ int main() {
         sf::degrees(180), // Angle
         2050, // SemiMajorAxis
         0.0, // Eccentricity
-        false, // CounterClockwise orbit
+        false, // Clockwise orbit
         7*pow(10, 6), // Mass
         50, // Radius
         sf::radians(2),
